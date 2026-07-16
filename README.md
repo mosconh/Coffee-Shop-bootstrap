@@ -30,4 +30,4 @@ First time using the bootstrap framework, the ‘’difficult’’ part was to 
 
 ### 🫴🏽**Preview**
 
-[![Watch the video](https://github.com/user-attachments/assets/130d3ead-e3b6-4f0e-bdc9-f861a2f68af4)](https://github.com/user-attachments/assets/130d3ead-e3b6-4f0e-bdc9-f861a2f68af4)
+[![Watch the video](https://github.com/user-attachments/assets/57fad76f-95de-449e-806c-d19a391a051e)](https://github.com/user-attachments/assets/57fad76f-95de-449e-806c-d19a391a051e)
