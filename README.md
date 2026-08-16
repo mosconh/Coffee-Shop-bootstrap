@@ -4,18 +4,21 @@
 
 ### 📜 Technologies
 
-- HTML
-- CSS
+- HTML5 — Page structure
+- CSS3 — Custom styling
 - VS Code (for writing the code)
-- Bootstrap
-- JavaScript
+- Bootstrap — Responsive layout and components
+- JavaScript — Interactivity
+- VS Code — Development environment
 
 ### 📁 Features
 
+- Responsive design
 - Interactive navigation bar
-- bootstrap framework
-- easy to read code
-- burger menu
+- Responsive burger menu
+- Bootstrap components and utility classes
+- Clean and easy-to-read code
+- Simple coffee shop-themed design
 
 ### 📍The Process
 
@@ -23,10 +26,17 @@ First time using the bootstrap framework, the ‘’difficult’’ part was to 
 
 ### 🚦Running the Project
 
-- Clone the repository
-- Open in your editor of choice (I use VS Code)
-- Run it with live server
-- You can change the style (read bootstrap’s documentation on their website)
+1. Clone the repository
+git clone https://github.com/your-username/your-repository.git
+
+2. Open the project
+
+Open the project folder in your preferred code editor.
+
+3. Run the website
+
+You can open the project using Live Server in VS Code.
+
 
 ### 🫴🏽**Preview**
 
