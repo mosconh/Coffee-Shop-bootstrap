@@ -29,9 +29,11 @@ First time using the bootstrap framework, the ‘’difficult’’ part was to 
 1. Clone the repository:
    
 git clone https://github.com/your-username/your-repository.git
+
 3. Open the project:
 
 Open the project folder in your preferred code editor.
+
 5. Run the website:
 
 You can open the project using Live Server in VS Code.
